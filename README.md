@@ -1,0 +1,183 @@
+# Awesome Intracortical BCI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of public datasets, benchmarks, decoders, real-time systems and tools for implanted brain-computer interfaces: intracortical arrays first, with ECoG, sEEG and endovascular work where it overlaps.
+
+EEG already has good lists (see [Related lists](#related-lists)). This one covers what sits under the skull: Utah arrays, microwires, Neuropixels in humans, and the code behind the clinical speech, handwriting and cursor BCIs. Everything listed is publicly downloadable or open source. Last full review: November 2026.
+
+## Contents
+
+- [Datasets](#datasets)
+  - [Human intracortical](#human-intracortical)
+  - [Non-human primate motor](#non-human-primate-motor)
+  - [Human ECoG and sEEG](#human-ecog-and-seeg)
+  - [Raw broadband](#raw-broadband)
+- [Benchmarks and competitions](#benchmarks-and-competitions)
+- [Decoders from clinical papers](#decoders-from-clinical-papers)
+  - [Speech and voice](#speech-and-voice)
+  - [Handwriting and typing](#handwriting-and-typing)
+  - [Cursor and reach](#cursor-and-reach)
+- [Decoder stability and recalibration](#decoder-stability-and-recalibration)
+- [Population and foundation models](#population-and-foundation-models)
+- [Real-time systems](#real-time-systems)
+- [Acquisition and device SDKs](#acquisition-and-device-sdks)
+- [Spike sorting and data standards](#spike-sorting-and-data-standards)
+- [Public code from companies](#public-code-from-companies)
+- [Related lists](#related-lists)
+- [Contributing](#contributing)
+
+## Datasets
+
+### Human intracortical
+
+Nearly all of these come from the BrainGate consortium, are released CC0 on Dryad, and ship processed features (threshold crossings and spike-band power in 10–20 ms bins), not raw voltage.
+
+- [Willett 2021 handwriting](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) - Attempted handwriting from participant T5; 1,000 sentences, 2×96 electrodes. Code: [fwillett/handwritingBCI](https://github.com/fwillett/handwritingBCI).
+- [Willett 2023 speech](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) - Attempted speech from T12 (ALS); 12,100 sentences. Data behind Brain-to-Text '24. Code: [fwillett/speechBCI](https://github.com/fwillett/speechBCI).
+- [Card 2024 speech](https://datadryad.org/dataset/doi:10.5061/dryad.dncjsxm85) - T15 (ALS), 10,948 sentences over 45 sessions and 20 months, 512 features per 20 ms bin. Data behind Brain-to-Text '25. Code: [Neuroprosthetics-Lab/nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text).
+- [Wairagkar 2025 voice synthesis](https://datadryad.org/dataset/doi:10.5061/dryad.2280gb64f) - Instantaneous brain-to-voice from 256 electrodes. Code: [Neuroprosthetics-Lab/brain-to-voice-2025](https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025).
+- [Kunz 2025 inner speech](https://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j) - Attempted versus imagined speech in four participants. Code: [nptl-stanford/inner_speech](https://github.com/nptl-stanford/inner_speech).
+- [Srinivasan 2026 speech modes](https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x5w) - Speech modes and loudness. Code: [Neuroprosthetics-Lab/srinivasan-speech-modes](https://github.com/Neuroprosthetics-Lab/srinivasan-speech-modes).
+- [Jude 2026 anarthria speech](https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk481) - Speech decoding after long-term loss of speech. Code: [justin-jude/anarthria-speech-bci](https://github.com/justin-jude/anarthria-speech-bci).
+- [Jude 2026 bimanual typing](https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk) - Two-handed attempted typing. Code: [justin-jude/typingBCI](https://github.com/justin-jude/typingBCI).
+- [Singer-Clark 2026 speech-cortex cursor](https://datadryad.org/dataset/doi:10.5061/dryad.prr4xgxzq) - 2-D cursor control from ventral precentral gyrus arrays. Code: [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex).
+- [Fan 2023 plug-and-play stability](https://datadryad.org/dataset/doi:10.5061/dryad.hqbzkh1p6) - About a year of handwriting-BCI sessions for testing decoder stability; FALCON H2 repackages them. Code: [cffan/CORP](https://github.com/cffan/CORP).
+- [Wilson 2025 unsupervised recalibration](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk6g) - Long-term cursor-control sessions. Code: [guyhwilson/nonstationarities](https://github.com/guyhwilson/nonstationarities).
+- [Pun 2024 recording instability](https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s) - Chronic signal instability in Utah arrays (T5, T11). Code: [ewinapun/MINDFUL](https://github.com/ewinapun/MINDFUL).
+- [Hahn 2026 array performance](https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h) - Microelectrode-array longevity across participants. Code: [nptl-stanford/array-paper](https://github.com/nptl-stanford/array-paper).
+- [Deo 2026 whole-body mosaic](https://datadryad.org/dataset/doi:10.5061/dryad.mpg4f4rg5) - Whole-body movement map in precentral gyrus. Code: [d-r-deo/pcg-mosaic](https://github.com/d-r-deo/pcg-mosaic).
+- [Rigotti-Thompson 2026 preparatory activity](https://datadryad.org/dataset/doi:10.5061/dryad.brv15dvr9) - Movement preparation in human motor cortex. Code: [snel-repo/human-preparatory-activity-paper](https://github.com/snel-repo/human-preparatory-activity-paper).
+- [Gusman 2025 drag-and-drop](https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1) - Drag-and-drop cursor control; features include five LFP bands. Code: [jgusman/drag-and-drop](https://github.com/jgusman/drag-and-drop).
+- [Gusman 2026 observation and anthropomorphicity](https://datadryad.org/dataset/doi:10.5061/dryad.37pvmcw08) - Sorted single units while observing actions. Code: [jgusman/anthropomorphicity](https://github.com/jgusman/anthropomorphicity).
+- [Deo 2024 bimanual cursor control](https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6xbb) - One- and two-handed movement and two-cursor control (T5). Code: [d-r-deo/bimanualBCI](https://github.com/d-r-deo/bimanualBCI).
+- [Willsey 2024 finger decoding and quadcopter](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk4f) - Five-finger decoding and virtual quadcopter control (T5). Code: [WillseyBCILab/BCI_Finger_Decoding_Quadcopter](https://github.com/WillseyBCILab/BCI_Finger_Decoding_Quadcopter).
+- [Vargas-Irwin 2025 gestures](https://datadryad.org/dataset/doi:10.5061/dryad.cvdncjtcq) - Gesture encoding in motor cortex ensembles. Code: [cvargasi/GestureEncoding](https://github.com/cvargasi/GestureEncoding).
+- [FALCON H1](https://dandiarchive.org/dandiset/000954) - 7-DoF attempted reach (Pitt), NWB on DANDI.
+- [FALCON H2](https://dandiarchive.org/dandiset/000950) - Attempted handwriting (Stanford), NWB on DANDI.
+- [Caltech PPC finger movements](https://dandiarchive.org/dandiset/000147) - Posterior parietal sorted units during attempted finger movements (Andersen lab), NWB.
+- [Caltech finger movements, left and right](https://dandiarchive.org/dandiset/000252) - Posterior parietal and motor-cortex units from two participants (Andersen lab), NWB.
+
+### Non-human primate motor
+
+- [O'Doherty, Cardoso, Makin and Sabes reaching](https://zenodo.org/records/583331) - Self-paced reaching with Utah arrays; the most-downloaded motor-BCI dataset.
+- [Churchland and Shenoy reaching](https://dandiarchive.org/dandiset/000070) - Delayed center-out and maze reaching.
+- [Neural Latents Benchmark datasets](https://neurallatents.github.io/datasets) - MC_Maze, MC_RTT, Area2_Bump and DMFC_RSG on DANDI, with test data now public.
+- [FALCON M1, M2 and B1](https://github.com/snel-repo/falcon-challenge) - Monkey reach, finger and songbird datasets in the FALCON benchmark.
+- [Chestek lab LINK](https://dandiarchive.org/dandiset/001201) - Long-term finger-movement recordings across years.
+- [KU Leuven VR navigation iBCI](https://datadryad.org/dataset/doi:10.5061/dryad.2bvq83c34) - Macaque BCI navigation in virtual reality.
+
+### Human ECoG and sEEG
+
+- [AJILE12](https://dandiarchive.org/dandiset/000055) - Naturalistic ECoG plus pose from 12 people, about 850 GB.
+- [Miller ECoG library](https://purl.stanford.edu/zk881ps0522) - 204 datasets from 34 patients across classic tasks.
+- [Bouchard and Chang consonant-vowel ECoG](https://dandiarchive.org/dandiset/000019) - Speech-production ECoG.
+- [Podcast ECoG](https://openneuro.org/datasets/ds005574) - ECoG while listening to a podcast.
+- [Brain Treebank](https://arxiv.org/abs/2411.08343) - About 40 hours of sEEG during movies with parsed words; base of the Neuroprobe benchmark.
+- [Dutch sEEG single-word production](https://github.com/neuralinterfacinglab/SingleWordProductionDutch) - Verwoert et al. 2022 speech sEEG with code.
+- [VocalMind](https://zenodo.org/records/14696348) - Mandarin speech sEEG from CUHK-Shenzhen.
+- [BCI2000 and CorTec Brain Interchange](https://dandiarchive.org/dandiset/000571) - Recordings from a fully implanted closed-loop system.
+
+### Raw broadband
+
+- [Neuralink Compression Challenge](https://github.com/phoboslab/neuralink_brainwire) - One hour of 1,024-channel, 20 kHz, 10-bit monkey recordings; the only public raw data from a commercial implant. Neuralink's original challenge page is offline as of November 2026, so this links the most-starred community entry, which documents the data. No license stated.
+
+## Benchmarks and competitions
+
+- [Brain-to-Text '24](https://eval.ai/web/challenges/challenge-page/2099/overview) - Word error rate on Willett 2023; open indefinitely.
+- [Brain-to-Text '25](https://www.kaggle.com/competitions/brain-to-text-25) - Kaggle competition on Card 2024 data; 466 teams.
+- [FALCON](https://github.com/snel-repo/falcon-challenge) - Few-shot decoding on held-out sessions across five datasets, with Docker submissions to EvalAI.
+- [Neural Latents Benchmark](https://github.com/neurallatents/nlb_tools) - Latent-dynamics modeling; evaluation closed January 2026, test data released.
+- [Neuroprobe](https://neuroprobe.dev) - 15 sEEG decoding tasks on the Brain Treebank.
+
+## Decoders from clinical papers
+
+Most of these are offline reproductions of published results, not the deployed real-time systems.
+
+### Speech and voice
+
+- [fwillett/speechBCI](https://github.com/fwillett/speechBCI) - GRU phoneme decoder plus n-gram language model from Willett 2023.
+- [cffan/neural_seq_decoder](https://github.com/cffan/neural_seq_decoder) - Compact PyTorch phoneme decoder for Willett 2023 data.
+- [Neuroprosthetics-Lab/nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text) - RNN decoder with 5-gram and OPT rescoring from Card 2024; the Brain-to-Text '25 baseline.
+- [Neuroprosthetics-Lab/phoneme-to-words-lm](https://github.com/Neuroprosthetics-Lab/phoneme-to-words-lm) - Lightweight C++ phoneme-to-word language model with LLM rescoring.
+- [Neuroprosthetics-Lab/brain-to-voice-2025](https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025) - Instantaneous voice synthesis from Wairagkar 2025.
+- [nptl-stanford/inner_speech](https://github.com/nptl-stanford/inner_speech) - Inner-speech decoding from Kunz 2025.
+- [UCSF-Chang-Lab-BRAVO/multimodal-decoding](https://github.com/UCSF-Chang-Lab-BRAVO/multimodal-decoding) - ECoG text, speech and avatar decoding from Metzger 2023.
+- [ChangLabUcsf/silent_spelling](https://github.com/ChangLabUcsf/silent_spelling) - ECoG spelling from Metzger 2022.
+- [cheoljun95/streaming.braindecoder](https://github.com/cheoljun95/streaming.braindecoder) - Streaming brain-to-voice decoder, likely from Littlejohn 2025.
+- [cronelab/delayed-speech-synthesis](https://github.com/cronelab/delayed-speech-synthesis) - ECoG speech synthesis in ALS from Angrick 2024.
+
+### Handwriting and typing
+
+- [fwillett/handwritingBCI](https://github.com/fwillett/handwritingBCI) - RNN handwriting decoder from Willett 2021.
+- [justin-jude/typingBCI](https://github.com/justin-jude/typingBCI) - Bimanual typing decoder from Jude 2026.
+
+### Cursor and reach
+
+- [fwillett/bciSim](https://github.com/fwillett/bciSim) - Closed-loop cursor BCI simulator.
+- [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex) - Cursor decoding from speech motor cortex (Singer-Clark 2026).
+
+## Decoder stability and recalibration
+
+Neural signals drift over days, so decoders degrade. These methods keep them working with little or no new labeled data.
+
+- [cffan/CORP](https://github.com/cffan/CORP) - Continual online recalibration of speech decoders using language-model pseudo-labels.
+- [guyhwilson/PRI-T](https://github.com/guyhwilson/PRI-T) - Unsupervised cursor-decoder recalibration (Wilson 2025).
+- [guyhwilson/nonstationarities](https://github.com/guyhwilson/nonstationarities) - Analysis of long-term nonstationarities in iBCI recordings.
+- [snel-repo/nomad](https://github.com/snel-repo/nomad) - NoMAD: aligns latent dynamics across days (Karpowicz 2025).
+- [bmkarpowicz/fa-stable-manifolds-python](https://github.com/bmkarpowicz/fa-stable-manifolds-python) - Python port of Degenhart 2020 manifold-based stabilization.
+
+## Population and foundation models
+
+- [arsedler9/lfads-torch](https://github.com/arsedler9/lfads-torch) - PyTorch LFADS for inferring latent dynamics.
+- [snel-repo/neural-data-transformers](https://github.com/snel-repo/neural-data-transformers) - Neural Data Transformer (NDT1).
+- [joel99/context_general_bci](https://github.com/joel99/context_general_bci) - NDT2, multi-context pretraining for iBCI.
+- [joel99/ndt3](https://github.com/joel99/ndt3) - NDT3, pretrained on about 2,000 hours of motor recordings; weights on [Hugging Face](https://huggingface.co/joel99/ndt3).
+- [neuro-galaxy/torch_brain](https://github.com/neuro-galaxy/torch_brain) - POYO and POYO+ models plus data tooling.
+- [neuro-galaxy/brainsets](https://github.com/neuro-galaxy/brainsets) - Download and preprocessing pipelines for neural datasets.
+- [AdaptiveMotorControlLab/CEBRA](https://github.com/AdaptiveMotorControlLab/CEBRA) - Contrastive embeddings of neural and behavioral data.
+
+## Real-time systems
+
+- [brandbci/brand](https://github.com/brandbci/brand) - BrainGate's real-time framework: process nodes over Redis Streams, under 8 ms end-to-end.
+- [pitt-rnel/rtma](https://github.com/pitt-rnel/rtma) - Real-Time Messaging Architecture used for Pitt's iBCI.
+- [ezmsg-org/ezmsg](https://github.com/ezmsg-org/ezmsg) - Python message-passing framework used in Johns Hopkins closed-loop speech work.
+- [bsdlab/Dareplane](https://github.com/bsdlab/Dareplane) - Modular closed-loop platform with CorTec and Alpha Omega modules.
+
+## Acquisition and device SDKs
+
+- [CerebusOSS/CereLink](https://github.com/CerebusOSS/CereLink) - Community SDK for Blackrock Cerebus/NeuroPort systems, including Python bindings.
+- [BlackrockMicrosystems/NPMK](https://github.com/BlackrockMicrosystems/NPMK) - MATLAB tools for reading Blackrock files.
+- [open-ephys/plugin-GUI](https://github.com/open-ephys/plugin-GUI) - Open Ephys acquisition software.
+- [billkarsh/SpikeGLX](https://github.com/billkarsh/SpikeGLX) - Neuropixels acquisition.
+- [Intan-Technologies/Intan-RHX](https://github.com/Intan-Technologies/Intan-RHX) - Intan recording controller software.
+
+## Spike sorting and data standards
+
+- [NeurodataWithoutBorders/pynwb](https://github.com/NeurodataWithoutBorders/pynwb) - Read and write NWB, the standard format on DANDI.
+- [dandi/dandi-cli](https://github.com/dandi/dandi-cli) - Download from and upload to the DANDI Archive.
+- [SpikeInterface/spikeinterface](https://github.com/SpikeInterface/spikeinterface) - One interface to most spike sorters and file formats.
+- [MouseLand/Kilosort](https://github.com/MouseLand/Kilosort) - Widely used spike sorter.
+
+## Public code from companies
+
+No implant company has released decoding code. These are the public repos that exist.
+
+- [neuralinkcorp/datarepo](https://github.com/neuralinkcorp/datarepo) - Neuralink's data catalog tooling (Apache-2.0); not BCI code.
+- [sciencecorp/synapse-api](https://github.com/sciencecorp/synapse-api) - Science Corp's gRPC device API, with [Python](https://github.com/sciencecorp/synapse-python) and [C++](https://github.com/sciencecorp/synapse-cpp) clients.
+- [BlackrockNeurotech/Python-Utilities](https://github.com/BlackrockNeurotech/Python-Utilities) - Blackrock file readers in Python.
+
+## Related lists
+
+- [NeuroTechX/awesome-bci](https://github.com/NeuroTechX/awesome-bci) - General BCI list, EEG-heavy.
+- [meagmohit/EEG-Datasets](https://github.com/meagmohit/EEG-Datasets) - Public EEG datasets.
+- [openlists/ElectrophysiologyData](https://github.com/openlists/ElectrophysiologyData) - Electrophysiology datasets across species.
+- [mazabou/awesome-neurofm](https://github.com/mazabou/awesome-neurofm) - Neural foundation models.
+
+## Contributing
+
+Contributions welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+To the extent possible under law, the contributors have waived all copyright and related rights to this work.
