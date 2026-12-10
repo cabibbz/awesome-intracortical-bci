@@ -34,6 +34,7 @@ body:
         - Acquisition and device SDKs
         - Spike sorting and data standards
         - Public code from companies
+        - Reviews
         - Other or not sure
     validations:
       required: true
