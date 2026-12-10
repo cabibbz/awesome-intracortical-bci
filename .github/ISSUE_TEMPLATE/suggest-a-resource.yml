@@ -1,0 +1,53 @@
+name: Suggest a resource
+description: Suggest a dataset, benchmark, decoder or tool for the list, without opening a pull request.
+title: "Add: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: The dataset, paper code or tool.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The canonical source, such as the Dryad, DANDI, Zenodo or OpenNeuro landing page for data, or the GitHub repo for code.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Datasets, human intracortical
+        - Datasets, non-human primate motor
+        - Datasets, human ECoG and sEEG
+        - Datasets, raw broadband
+        - Benchmarks and competitions
+        - Decoders from clinical papers
+        - Decoder stability and recalibration
+        - Population and foundation models
+        - Real-time systems
+        - Acquisition and device SDKs
+        - Spike sorting and data standards
+        - Public code from companies
+        - Other or not sure
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it is
+      description: For data, what was recorded and from whom (participant code or species, task) and the paper. For code, which paper it reproduces, if any.
+    validations:
+      required: true
+  - type: checkboxes
+    id: access
+    attributes:
+      label: Access
+      options:
+        - label: It can be downloaded or used without asking the authors (no data-on-request, no closed source).
+          required: true

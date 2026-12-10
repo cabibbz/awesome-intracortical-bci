@@ -1,6 +1,6 @@
 # Contribution guidelines
 
-Thanks for helping keep this list useful. Open a pull request that edits `README.md`.
+Thanks for helping keep this list useful. Open a pull request that edits `README.md`. If you would rather not open a pull request, use the [Suggest a resource](https://github.com/cabibbz/awesome-intracortical-bci/issues/new?template=suggest-a-resource.yml) form instead.
 
 ## What belongs here
 

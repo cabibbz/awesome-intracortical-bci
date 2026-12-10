@@ -23,13 +23,14 @@ EEG already has good lists (see [Related lists](#related-lists)). This one cover
 - [Spike sorting and data standards](#spike-sorting-and-data-standards)
 - [Public code from companies](#public-code-from-companies)
 - [Related lists](#related-lists)
-- [Contributing](#contributing)
 
 ## Datasets
 
 ### Human intracortical
 
 Nearly all of these come from the BrainGate consortium, are released CC0 on Dryad, and ship processed features (threshold crossings and spike-band power in 10–20 ms bins), not raw voltage.
+
+To load several of them in one format (NWB or torch_brain), and for known differences between releases (some T15 files use a different electrode order from Card 2024, and Kunz 2025 repeats some Card 2024 recordings), see [ibci-datasets](https://github.com/cabibbz/ibci-datasets) and its [errata](https://github.com/cabibbz/ibci-datasets/blob/main/ERRATA.md).
 
 - [Willett 2021 handwriting](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) - Attempted handwriting from participant T5; 1,000 sentences, 2×96 electrodes. Code: [fwillett/handwritingBCI](https://github.com/fwillett/handwritingBCI).
 - [Willett 2023 speech](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) - Attempted speech from T12 (ALS); 12,100 sentences. Data behind Brain-to-Text '24. Code: [fwillett/speechBCI](https://github.com/fwillett/speechBCI).
@@ -156,6 +157,7 @@ Neural signals drift over days, so decoders degrade. These methods keep them wor
 - [dandi/dandi-cli](https://github.com/dandi/dandi-cli) - Download from and upload to the DANDI Archive.
 - [SpikeInterface/spikeinterface](https://github.com/SpikeInterface/spikeinterface) - One interface to most spike sorters and file formats.
 - [MouseLand/Kilosort](https://github.com/MouseLand/Kilosort) - Widely used spike sorter.
+- [cabibbz/ibci-datasets](https://github.com/cabibbz/ibci-datasets) - Readers for the human Dryad releases that write NWB and torch_brain files, with a Dryad download client; pre-alpha.
 
 ## Public code from companies
 
@@ -176,8 +178,3 @@ No implant company has released decoding code. These are the public repos that e
 
 Contributions welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.
 
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the contributors have waived all copyright and related rights to this work.
