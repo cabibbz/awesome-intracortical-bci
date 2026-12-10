@@ -32,45 +32,45 @@ Nearly all of these come from the BrainGate consortium, are released CC0 on Drya
 
 To load several of them in one format (NWB or torch_brain), and for known differences between releases (some T15 files use a different electrode order from Card 2024, and Kunz 2025 repeats some Card 2024 recordings), see [ibci-datasets](https://github.com/cabibbz/ibci-datasets) and its [errata](https://github.com/cabibbz/ibci-datasets/blob/main/ERRATA.md).
 
-- [Willett 2021 handwriting](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) - Attempted handwriting from participant T5; 1,000 sentences, 2×96 electrodes. Code: [fwillett/handwritingBCI](https://github.com/fwillett/handwritingBCI).
-- [Willett 2023 speech](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) - Attempted speech from T12 (ALS); 12,100 sentences. Data behind Brain-to-Text '24. Code: [fwillett/speechBCI](https://github.com/fwillett/speechBCI).
-- [Card 2024 speech](https://datadryad.org/dataset/doi:10.5061/dryad.dncjsxm85) - T15 (ALS), 10,948 sentences over 45 sessions and 20 months, 512 features per 20 ms bin. Data behind Brain-to-Text '25. Code: [Neuroprosthetics-Lab/nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text).
-- [Wairagkar 2025 voice synthesis](https://datadryad.org/dataset/doi:10.5061/dryad.2280gb64f) - Instantaneous brain-to-voice from 256 electrodes. Code: [Neuroprosthetics-Lab/brain-to-voice-2025](https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025).
-- [Kunz 2025 inner speech](https://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j) - Attempted versus imagined speech in four participants. Code: [nptl-stanford/inner_speech](https://github.com/nptl-stanford/inner_speech).
-- [Srinivasan 2026 speech modes](https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x5w) - Speech modes and loudness. Code: [Neuroprosthetics-Lab/srinivasan-speech-modes](https://github.com/Neuroprosthetics-Lab/srinivasan-speech-modes).
-- [Jude 2026 anarthria speech](https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk481) - Speech decoding after long-term loss of speech. Code: [justin-jude/anarthria-speech-bci](https://github.com/justin-jude/anarthria-speech-bci).
-- [Jude 2026 bimanual typing](https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk) - Two-handed attempted typing. Code: [justin-jude/typingBCI](https://github.com/justin-jude/typingBCI).
-- [Singer-Clark 2026 speech-cortex cursor](https://datadryad.org/dataset/doi:10.5061/dryad.prr4xgxzq) - 2-D cursor control from ventral precentral gyrus arrays. Code: [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex).
-- [Fan 2023 plug-and-play stability](https://datadryad.org/dataset/doi:10.5061/dryad.hqbzkh1p6) - About a year of handwriting-BCI sessions for testing decoder stability; FALCON H2 repackages them. Code: [cffan/CORP](https://github.com/cffan/CORP).
-- [Wilson 2025 unsupervised recalibration](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk6g) - Long-term cursor-control sessions. Code: [guyhwilson/nonstationarities](https://github.com/guyhwilson/nonstationarities).
-- [Pun 2024 recording instability](https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s) - Chronic signal instability in Utah arrays (T5, T11). Code: [ewinapun/MINDFUL](https://github.com/ewinapun/MINDFUL).
-- [Hahn 2026 array performance](https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h) - Microelectrode-array longevity across participants. Code: [nptl-stanford/array-paper](https://github.com/nptl-stanford/array-paper).
-- [Deo 2026 whole-body mosaic](https://datadryad.org/dataset/doi:10.5061/dryad.mpg4f4rg5) - Whole-body movement map in precentral gyrus. Code: [d-r-deo/pcg-mosaic](https://github.com/d-r-deo/pcg-mosaic).
-- [Rigotti-Thompson 2026 preparatory activity](https://datadryad.org/dataset/doi:10.5061/dryad.brv15dvr9) - Movement preparation in human motor cortex. Code: [snel-repo/human-preparatory-activity-paper](https://github.com/snel-repo/human-preparatory-activity-paper).
-- [Gusman 2025 drag-and-drop](https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1) - Drag-and-drop cursor control; features include five LFP bands. Code: [jgusman/drag-and-drop](https://github.com/jgusman/drag-and-drop).
-- [Gusman 2026 observation and anthropomorphicity](https://datadryad.org/dataset/doi:10.5061/dryad.37pvmcw08) - Sorted single units while observing actions. Code: [jgusman/anthropomorphicity](https://github.com/jgusman/anthropomorphicity).
-- [Deo 2024 bimanual cursor control](https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6xbb) - One- and two-handed movement and two-cursor control (T5). Code: [d-r-deo/bimanualBCI](https://github.com/d-r-deo/bimanualBCI).
-- [Willsey 2024 finger decoding and quadcopter](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk4f) - Five-finger decoding and virtual quadcopter control (T5). Code: [WillseyBCILab/BCI_Finger_Decoding_Quadcopter](https://github.com/WillseyBCILab/BCI_Finger_Decoding_Quadcopter).
-- [Vargas-Irwin 2025 gestures](https://datadryad.org/dataset/doi:10.5061/dryad.cvdncjtcq) - Gesture encoding in motor cortex ensembles. Code: [cvargasi/GestureEncoding](https://github.com/cvargasi/GestureEncoding).
-- [FALCON H1](https://dandiarchive.org/dandiset/000954) - 7-DoF attempted reach (Pitt), NWB on DANDI.
-- [FALCON H2](https://dandiarchive.org/dandiset/000950) - Attempted handwriting (Stanford), NWB on DANDI.
-- [Caltech PPC finger movements](https://dandiarchive.org/dandiset/000147) - Posterior parietal sorted units during attempted finger movements (Andersen lab), NWB.
-- [Caltech finger movements, left and right](https://dandiarchive.org/dandiset/000252) - Posterior parietal and motor-cortex units from two participants (Andersen lab), NWB.
+- [Willett 2021 handwriting](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) - Attempted handwriting from participant T5; 1,000 sentences, 2×96 electrodes. Paper: [Nature 2021](https://doi.org/10.1038/s41586-021-03506-2). Code: [fwillett/handwritingBCI](https://github.com/fwillett/handwritingBCI).
+- [Willett 2023 speech](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) - Attempted speech from T12 (ALS); 12,100 sentences. Data behind Brain-to-Text '24. Paper: [Nature 2023](https://doi.org/10.1038/s41586-023-06377-x). Code: [fwillett/speechBCI](https://github.com/fwillett/speechBCI).
+- [Card 2024 speech](https://datadryad.org/dataset/doi:10.5061/dryad.dncjsxm85) - T15 (ALS), 10,948 sentences over 45 sessions and 20 months, 512 features per 20 ms bin. Data behind Brain-to-Text '25. Paper: [NEJM 2024](https://doi.org/10.1056/NEJMoa2314132). Code: [Neuroprosthetics-Lab/nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text).
+- [Wairagkar 2025 voice synthesis](https://datadryad.org/dataset/doi:10.5061/dryad.2280gb64f) - Instantaneous brain-to-voice from 256 electrodes. Paper: [Nature 2025](https://doi.org/10.1038/s41586-025-09127-3). Code: [Neuroprosthetics-Lab/brain-to-voice-2025](https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025).
+- [Kunz 2025 inner speech](https://datadryad.org/dataset/doi:10.5061/dryad.gf1vhhn1j) - Attempted versus imagined speech in four participants. Paper: [Cell 2025](https://doi.org/10.1016/j.cell.2025.06.015). Code: [nptl-stanford/inner_speech](https://github.com/nptl-stanford/inner_speech).
+- [Srinivasan 2026 speech modes](https://datadryad.org/dataset/doi:10.5061/dryad.2547d7x5w) - Speech modes and loudness. Paper: [Nature Communications 2026](https://doi.org/10.1038/s41467-026-71284-4). Code: [Neuroprosthetics-Lab/srinivasan-speech-modes](https://github.com/Neuroprosthetics-Lab/srinivasan-speech-modes).
+- [Jude 2026 anarthria speech](https://datadryad.org/dataset/doi:10.5061/dryad.vq83bk481) - Speech decoding after long-term loss of speech. Paper: [Cell Reports 2026](https://doi.org/10.1016/j.celrep.2026.117162). Code: [justin-jude/anarthria-speech-bci](https://github.com/justin-jude/anarthria-speech-bci).
+- [Jude 2026 bimanual typing](https://datadryad.org/dataset/doi:10.5061/dryad.cz8w9gjjk) - Two-handed attempted typing. Paper: [Nature Neuroscience 2026](https://doi.org/10.1038/s41593-026-02218-y). Code: [justin-jude/typingBCI](https://github.com/justin-jude/typingBCI).
+- [Singer-Clark 2025 speech-cortex cursor](https://datadryad.org/dataset/doi:10.5061/dryad.prr4xgxzq) - 2-D cursor control from ventral precentral gyrus arrays. Paper: [J. Neural Eng. 2025](https://doi.org/10.1088/1741-2552/add0e5). Code: [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex).
+- [Fan 2023 plug-and-play stability](https://datadryad.org/dataset/doi:10.5061/dryad.hqbzkh1p6) - About a year of handwriting-BCI sessions for testing decoder stability; FALCON H2 repackages them. Paper: [NeurIPS 2023](https://doi.org/10.52202/075280-1831). Code: [cffan/CORP](https://github.com/cffan/CORP).
+- [Wilson 2025 unsupervised recalibration](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk6g) - Long-term cursor-control sessions. Paper: [Nature Biomedical Engineering 2025](https://doi.org/10.1038/s41551-025-01536-z). Code: [guyhwilson/nonstationarities](https://github.com/guyhwilson/nonstationarities).
+- [Pun 2024 recording instability](https://datadryad.org/dataset/doi:10.5061/dryad.n2z34tn5s) - Chronic signal instability in Utah arrays (T5, T11). Paper: [Communications Biology 2024](https://doi.org/10.1038/s42003-024-06784-4). Code: [ewinapun/MINDFUL](https://github.com/ewinapun/MINDFUL).
+- [Hahn 2026 array performance](https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h) - Microelectrode-array longevity across participants. Paper: [Nature Medicine 2026](https://doi.org/10.1038/s41591-026-04530-3). Code: [nptl-stanford/array-paper](https://github.com/nptl-stanford/array-paper).
+- [Deo 2026 whole-body mosaic](https://datadryad.org/dataset/doi:10.5061/dryad.mpg4f4rg5) - Whole-body movement map in precentral gyrus. Paper: [Nature 2026](https://doi.org/10.1038/s41586-026-10653-x). Code: [d-r-deo/pcg-mosaic](https://github.com/d-r-deo/pcg-mosaic).
+- [Rigotti-Thompson 2026 preparatory activity](https://datadryad.org/dataset/doi:10.5061/dryad.brv15dvr9) - Movement preparation in human motor cortex. Paper: [Current Biology 2026](https://doi.org/10.1016/j.cub.2026.07.040). Code: [snel-repo/human-preparatory-activity-paper](https://github.com/snel-repo/human-preparatory-activity-paper).
+- [Gusman 2025 drag-and-drop](https://datadryad.org/dataset/doi:10.5061/dryad.98sf7m0v1) - Drag-and-drop cursor control; features include five LFP bands. Paper: [J. Neural Eng. 2025](https://doi.org/10.1088/1741-2552/adb180). Code: [jgusman/drag-and-drop](https://github.com/jgusman/drag-and-drop).
+- [Gusman 2026 observation and anthropomorphicity](https://datadryad.org/dataset/doi:10.5061/dryad.37pvmcw08) - Sorted single units while observing actions. Paper: [PNAS 2026](https://doi.org/10.1073/pnas.2537457123). Code: [jgusman/anthropomorphicity](https://github.com/jgusman/anthropomorphicity).
+- [Deo 2024 bimanual cursor control](https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6xbb) - One- and two-handed movement and two-cursor control (T5). Paper: [Scientific Reports 2024](https://doi.org/10.1038/s41598-024-51617-3). Code: [d-r-deo/bimanualBCI](https://github.com/d-r-deo/bimanualBCI).
+- [Willsey 2025 finger decoding and quadcopter](https://datadryad.org/dataset/doi:10.5061/dryad.1jwstqk4f) - Five-finger decoding and virtual quadcopter control (T5). Paper: [Nature Medicine 2025](https://doi.org/10.1038/s41591-024-03341-8). Code: [WillseyBCILab/BCI_Finger_Decoding_Quadcopter](https://github.com/WillseyBCILab/BCI_Finger_Decoding_Quadcopter).
+- [Vargas-Irwin 2025 gestures](https://datadryad.org/dataset/doi:10.5061/dryad.cvdncjtcq) - Gesture encoding in motor cortex ensembles. Paper: [Communications Biology 2025](https://doi.org/10.1038/s42003-025-08557-z). Code: [cvargasi/GestureEncoding](https://github.com/cvargasi/GestureEncoding).
+- [FALCON H1](https://dandiarchive.org/dandiset/000954) - 7-DoF attempted reach (Pitt), NWB on DANDI. Paper: [FALCON, bioRxiv 2024](https://doi.org/10.1101/2024.09.15.613126).
+- [FALCON H2](https://dandiarchive.org/dandiset/000950) - Attempted handwriting (Stanford), NWB on DANDI. Paper: [FALCON, bioRxiv 2024](https://doi.org/10.1101/2024.09.15.613126).
+- [Caltech PPC finger movements](https://dandiarchive.org/dandiset/000147) - Posterior parietal sorted units during attempted finger movements (Andersen lab), NWB. Paper: [eLife 2022](https://doi.org/10.7554/eLife.74478).
+- [Caltech finger movements, left and right](https://dandiarchive.org/dandiset/000252) - Posterior parietal and motor-cortex units from two participants (Andersen lab), NWB. Paper: [medRxiv 2022](https://doi.org/10.1101/2022.12.07.22283227).
 
 ### Non-human primate motor
 
 - [O'Doherty, Cardoso, Makin and Sabes reaching](https://zenodo.org/records/583331) - Self-paced reaching with Utah arrays; the most-downloaded motor-BCI dataset.
-- [Churchland and Shenoy reaching](https://dandiarchive.org/dandiset/000070) - Delayed center-out and maze reaching.
+- [Churchland and Shenoy reaching](https://dandiarchive.org/dandiset/000070) - Delayed center-out and maze reaching. Paper: [Nature 2012](https://doi.org/10.1038/nature11129).
 - [Neural Latents Benchmark datasets](https://neurallatents.github.io/datasets) - MC_Maze, MC_RTT, Area2_Bump and DMFC_RSG on DANDI, with test data now public.
 - [FALCON M1, M2 and B1](https://github.com/snel-repo/falcon-challenge) - Monkey reach, finger and songbird datasets in the FALCON benchmark.
-- [Chestek lab LINK](https://dandiarchive.org/dandiset/001201) - Long-term finger-movement recordings across years.
-- [KU Leuven VR navigation iBCI](https://datadryad.org/dataset/doi:10.5061/dryad.2bvq83c34) - Macaque BCI navigation in virtual reality.
+- [Chestek lab LINK](https://dandiarchive.org/dandiset/001201) - Long-term finger-movement recordings across years. Paper: [NeurIPS 2025](https://doi.org/10.52202/085713-4642).
+- [KU Leuven VR navigation iBCI](https://datadryad.org/dataset/doi:10.5061/dryad.2bvq83c34) - Macaque BCI navigation in virtual reality. Paper: [Science Advances 2026](https://doi.org/10.1126/sciadv.adw3876).
 
 ### Human ECoG and sEEG
 
-- [AJILE12](https://dandiarchive.org/dandiset/000055) - Naturalistic ECoG plus pose from 12 people, about 850 GB.
+- [AJILE12](https://dandiarchive.org/dandiset/000055) - Naturalistic ECoG plus pose from 12 people, about 850 GB. Paper: [Scientific Data 2022](https://doi.org/10.1038/s41597-022-01280-y).
 - [Miller ECoG library](https://purl.stanford.edu/zk881ps0522) - 204 datasets from 34 patients across classic tasks.
-- [Bouchard and Chang consonant-vowel ECoG](https://dandiarchive.org/dandiset/000019) - Speech-production ECoG.
+- [Bouchard and Chang consonant-vowel ECoG](https://dandiarchive.org/dandiset/000019) - Speech-production ECoG. Paper: [Nature 2013](https://doi.org/10.1038/nature11911).
 - [Podcast ECoG](https://openneuro.org/datasets/ds005574) - ECoG while listening to a podcast.
 - [Brain Treebank](https://arxiv.org/abs/2411.08343) - About 40 hours of sEEG during movies with parsed words; base of the Neuroprobe benchmark.
 - [Dutch sEEG single-word production](https://github.com/neuralinterfacinglab/SingleWordProductionDutch) - Verwoert et al. 2022 speech sEEG with code.
@@ -114,7 +114,7 @@ Most of these are offline reproductions of published results, not the deployed r
 ### Cursor and reach
 
 - [fwillett/bciSim](https://github.com/fwillett/bciSim) - Closed-loop cursor BCI simulator.
-- [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex) - Cursor decoding from speech motor cortex (Singer-Clark 2026).
+- [Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex](https://github.com/Neuroprosthetics-Lab/BCI-cursor-control-from-speech-motor-cortex) - Cursor decoding from speech motor cortex (Singer-Clark 2025).
 
 ## Decoder stability and recalibration
 
