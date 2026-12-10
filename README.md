@@ -28,7 +28,7 @@ EEG already has good lists (see [Related lists](#related-lists)). This one cover
 
 ### Human intracortical
 
-Nearly all of these come from the BrainGate consortium, are released CC0 on Dryad, and ship processed features (threshold crossings and spike-band power in 10–20 ms bins), not raw voltage.
+Nearly all of these come from the BrainGate consortium, are released CC0 on Dryad, and ship processed features (threshold crossings and spike-band power in 10–20 ms bins), not raw voltage. Sizes, bin widths, layouts and known problems for each are in [Human datasets at a glance](datasets.md).
 
 To load several of them in one format (NWB or torch_brain), and for known differences between releases (some T15 files use a different electrode order from Card 2024, and Kunz 2025 repeats some Card 2024 recordings), see [ibci-datasets](https://github.com/cabibbz/ibci-datasets) and its [errata](https://github.com/cabibbz/ibci-datasets/blob/main/ERRATA.md).
 
