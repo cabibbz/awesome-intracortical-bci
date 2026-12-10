@@ -71,7 +71,9 @@ To load several of them in one format (NWB or torch_brain), and for known differ
 
 - [O'Doherty 2017 reaching](https://zenodo.org/records/788569) - Self-paced reaches to targets on a grid by two macaques, with sorted spikes from M1 (plus S1 in some sessions).
 - [Churchland 2012 reaching](https://dandiarchive.org/dandiset/000070) - Delayed center-out and maze reaching. Paper: [Nature 2012](https://doi.org/10.1038/nature11129).
+- [Even-Chen 2019 premotor delay activity](https://dandiarchive.org/dandiset/000121) - Utah arrays in motor and premotor cortex of two macaques across four cursor-movement task designs, with threshold crossings, LFP, and hand, eye and cursor position, NWB. Paper: [PLOS Computational Biology 2019](https://doi.org/10.1371/journal.pcbi.1006808).
 - [Neural Latents Benchmark datasets](https://neurallatents.github.io/datasets) - MC_Maze, MC_RTT, Area2_Bump and DMFC_RSG on DANDI, with test data now public.
+- [NeuroTask](https://github.com/catniplab/NeuroTask) - Six macaque motor-cortex datasets (148 sessions, 19 animals, 7 tasks) put in one schema for multi-task and multi-session modelling, with baseline notebooks; NWB on DANDI and Parquet on Kaggle.
 - [FALCON M1, M2 and B1](https://github.com/snel-repo/falcon-challenge) - Monkey reach, finger and songbird datasets in the FALCON benchmark.
 - [Temmar 2025 LINK](https://dandiarchive.org/dandiset/001201) - Long-term finger-movement recordings across years. Paper: [NeurIPS 2025](https://doi.org/10.52202/085713-4642).
 - [Saussus 2026 VR navigation](https://datadryad.org/dataset/doi:10.5061/dryad.2bvq83c34) - Macaque BCI navigation in virtual reality. Paper: [Science Advances 2026](https://doi.org/10.1126/sciadv.adw3876).
