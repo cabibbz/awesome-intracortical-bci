@@ -87,7 +87,7 @@ To load several of them in one format (NWB or torch_brain), and for known differ
 - [Brain-to-Text '25](https://www.kaggle.com/competitions/brain-to-text-25) - Kaggle competition on Card 2024 data; 466 teams.
 - [FALCON](https://github.com/snel-repo/falcon-challenge) - Few-shot decoding on held-out sessions across five datasets, with Docker submissions to EvalAI.
 - [Neural Latents Benchmark](https://github.com/neurallatents/nlb_tools) - Latent-dynamics modeling; evaluation closed January 2026, test data released.
-- [Neuroprobe](https://neuroprobe.dev) - 15 sEEG decoding tasks on the Brain Treebank.
+- [Neuroprobe](https://github.com/insight-neuro/neuroprobe) - 15 sEEG decoding tasks on the Brain Treebank.
 
 ## Decoders from clinical papers
 
