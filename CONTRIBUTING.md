@@ -5,7 +5,7 @@ Thanks for helping keep this list useful. Open a pull request that edits `README
 ## What belongs here
 
 - Data or code for **implanted** brain-computer interfaces: intracortical arrays, microwires, human Neuropixels, ECoG, sEEG or endovascular devices.
-- It must be **publicly downloadable or open source**. Data available only on request, and closed-source software, do not qualify.
+- It must be **publicly downloadable**. Data available only on request, and closed-source software, do not qualify. Code without a license file is accepted, since many paper repos have none, but say so if it matters.
 - Non-invasive (EEG, MEG, fNIRS, EMG) resources belong in the lists under Related lists, unless they are mainly about implanted BCIs.
 
 ## How to add an entry
