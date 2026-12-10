@@ -108,7 +108,7 @@ To load several of them in one format (NWB or torch_brain), and for known differ
 - [Brain-to-Text '25](https://www.kaggle.com/competitions/brain-to-text-25) - Kaggle competition on Card 2024 data; 466 teams.
 - [FALCON](https://github.com/snel-repo/falcon-challenge) - Few-shot decoding on held-out sessions across five datasets, with Docker submissions to EvalAI.
 - [Neural Latents Benchmark](https://github.com/neurallatents/nlb_tools) - Latent-dynamics modeling; evaluation closed January 2026, test data released.
-- [Neuroprobe](https://github.com/insight-neuro/neuroprobe) - 15 sEEG decoding tasks on the Brain Treebank.
+- [Neuroprobe](https://github.com/insight-neuro/neuroprobe) - Decoding tasks across vision, language and audio on the Brain Treebank sEEG, for evaluating intracranial foundation models.
 
 ## Decoders from clinical papers
 
@@ -119,7 +119,7 @@ Most of these are offline reproductions of published results, not the deployed r
 - [fwillett/speechBCI](https://github.com/fwillett/speechBCI) - GRU phoneme decoder plus n-gram language model from Willett 2023.
 - [cffan/neural_seq_decoder](https://github.com/cffan/neural_seq_decoder) - Compact PyTorch phoneme decoder for Willett 2023 data.
 - [Neuroprosthetics-Lab/nejm-brain-to-text](https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text) - RNN decoder with 5-gram and OPT rescoring from Card 2024; the Brain-to-Text '25 baseline.
-- [Neuroprosthetics-Lab/phoneme-to-words-lm](https://github.com/Neuroprosthetics-Lab/phoneme-to-words-lm) - Lightweight C++ phoneme-to-word language model with LLM rescoring.
+- [Neuroprosthetics-Lab/phoneme-to-words-lm](https://github.com/Neuroprosthetics-Lab/phoneme-to-words-lm) - Phoneme-to-word decoding with KenLM n-gram models and Flashlight-Text, plus optional LLM rescoring; replaces the Kaldi and OpenFST pipeline of earlier baselines.
 - [Neuroprosthetics-Lab/brain-to-voice-2025](https://github.com/Neuroprosthetics-Lab/brain-to-voice-2025) - Instantaneous voice synthesis from Wairagkar 2025.
 - [nptl-stanford/inner_speech](https://github.com/nptl-stanford/inner_speech) - Inner-speech decoding from Kunz 2025.
 - [UCSF-Chang-Lab-BRAVO/multimodal-decoding](https://github.com/UCSF-Chang-Lab-BRAVO/multimodal-decoding) - ECoG text, speech and avatar decoding from Metzger 2023.
@@ -163,14 +163,14 @@ Neural signals drift over days, so decoders degrade. These methods keep them wor
 
 ## Real-time systems
 
-- [brandbci/brand](https://github.com/brandbci/brand) - BrainGate's real-time framework: process nodes over Redis Streams, under 8 ms end-to-end.
+- [brandbci/brand](https://github.com/brandbci/brand) - BrainGate's real-time framework: Linux process nodes connected through Redis; an RNN decoder runs in under 8 ms from neural input to prediction. Paper: [J. Neural Eng. 2024](https://doi.org/10.1088/1741-2552/ad3b3a).
 - [pitt-rnel/rtma](https://github.com/pitt-rnel/rtma) - Real-Time Messaging Architecture used for Pitt's iBCI.
-- [ezmsg-org/ezmsg](https://github.com/ezmsg-org/ezmsg) - Python message-passing framework used in Johns Hopkins closed-loop speech work.
+- [ezmsg-org/ezmsg](https://github.com/ezmsg-org/ezmsg) - Python message-passing framework used in Johns Hopkins closed-loop speech BCI work. Paper: [Advanced Science 2023](https://doi.org/10.1002/advs.202304853).
 - [bsdlab/Dareplane](https://github.com/bsdlab/Dareplane) - Modular closed-loop platform with CorTec and Alpha Omega modules.
 
 ## Acquisition and device SDKs
 
-- [CerebusOSS/CereLink](https://github.com/CerebusOSS/CereLink) - Community SDK for Blackrock Cerebus/NeuroPort systems, including Python bindings.
+- [CerebusOSS/CereLink](https://github.com/CerebusOSS/CereLink) - SDK for Blackrock Cerebus, CerePlex and Gemini hardware, with a Python wrapper (pycbsdk).
 - [BlackrockNeurotech/NPMK](https://github.com/BlackrockNeurotech/NPMK) - MATLAB tools for reading Blackrock files.
 - [open-ephys/plugin-GUI](https://github.com/open-ephys/plugin-GUI) - Open Ephys acquisition software.
 - [billkarsh/SpikeGLX](https://github.com/billkarsh/SpikeGLX) - Neuropixels acquisition.
