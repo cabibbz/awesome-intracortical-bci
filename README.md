@@ -81,6 +81,7 @@ To load several of them in one format (NWB or torch_brain), and for known differ
 - [Mender 2023 finger context](https://datadryad.org/dataset/doi:10.5061/dryad.p2ngf1vtn) - Two macaques controlling virtual fingers with a BMI across changes in task context (Chestek lab). Paper: [eLife 2023](https://doi.org/10.7554/eLife.82598).
 - [Athalye and Khanna 2023 cursor BMI](https://dandiarchive.org/dandiset/000404) - Binned spikes from chronic microwire arrays in PMd and M1 of macaques during 2-D cursor BMI control, NWB. Paper: [Current Biology 2023](https://doi.org/10.1016/j.cub.2023.06.027). Code: [pkhanna104/bmi_dynamics_code](https://github.com/pkhanna104/bmi_dynamics_code).
 - [De Schrijver 2026 ventral premotor BMI](https://datadryad.org/dataset/doi:10.5061/dryad.jsxksn0qd) - Utah arrays in F5c, PMd and M1 of two macaques during online cursor and avatar control. Paper: [Scientific Reports 2026](https://doi.org/10.1038/s41598-026-38536-1).
+- [Trautmann 2021 optical BCI](https://datadryad.org/dataset/doi:10.5061/dryad.cnp5hqc4k) - Two-photon calcium imaging of dendrites in macaque PMd and M1, the signals that drove an online optical BCI: raw imaging from one session (5.4 GB) and per-ROI tuning statistics from all 36 imaging sessions. Imaging, not electrode data. Paper: [Nature Communications 2021](https://doi.org/10.1038/s41467-021-23884-5). Code: [Zenodo](https://doi.org/10.5281/zenodo.4766453).
 
 ### Human ECoG and sEEG
 
@@ -95,6 +96,7 @@ To load several of them in one format (NWB or torch_brain), and for known differ
 - [Natraj 2025 ECoG BCI](https://dandiarchive.org/dandiset/001535) - Long-term 128-channel ECoG over sensorimotor cortex while a participant with tetraplegia controls a 3-D directional BCI, NWB. Paper: [Cell 2025](https://doi.org/10.1016/j.cell.2025.02.001).
 - [Vansteensel 2016 fully implanted ECoG BCI](https://datadryad.org/dataset/doi:10.5061/dryad.k9f10) - Two example runs (a click task and a target task, about 0.35 MB) from a fully implanted ECoG BCI in a person with late-stage ALS. Paper: [NEJM 2016](https://doi.org/10.1056/nejmoa1608085).
 - [BCI Competition IV dataset 4](https://bbci.de/competition/iv/) - ECoG with data-glove finger flexion from three epilepsy patients, with the competition's fixed train and test split (2008).
+- [Pahwa 2015 wake and sleep ECoG](https://datadryad.org/dataset/doi:10.5061/dryad.4f92n) - Subdural ECoG from four people during wakefulness and sleep, used to switch a BCI on or off from the user's state, about 4.4 GB. Paper: [PLOS ONE 2015](https://doi.org/10.1371/journal.pone.0142947).
 
 ### Raw broadband
 
